@@ -1,0 +1,5 @@
+ml_artifacts
+tmp
+mlruns
+venv
+normalized_movies.csv
